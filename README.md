@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # gsc-cannibalization-finder
 
@@ -24,6 +24,8 @@ The tool prints its report in Brazilian Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -197,6 +199,24 @@ the service pages and the location pages from competing for the same
 query, where each page has its own target term and the overlap is checked
 in Search Console data. It is generalized here for public use, with no
 site-specific rules.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é Google Search Console?](https://lucasferrazseo.com/glossario/google-search-console/) (glossary entry, Lucas Ferraz SEO): what the free Google panel shows (searches, clicks, indexing) and how to verify a site and read each report.
+- [Posição média do Search Console x posição vista](https://lucasferraz.com/blog/posicao-media-do-search-console/) (article on lucasferraz.com): why the Search Console average position differs from the position seen on Google: the mix of queries per page.
+- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (glossary entry, Lucas Ferraz SEO): what a keyword is, its types and how to choose the right one for each page.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI that compares the top 10 of two or more searches to tell whether one page can serve them.
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI that proposes the dominant page type in the top 10 of a search.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Polite internal link crawler: orphans, depth, generic anchors, nofollow and redirects.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Verified list of free and open source SEO tools by task, with license and limits.
 
 ## Contributing
 

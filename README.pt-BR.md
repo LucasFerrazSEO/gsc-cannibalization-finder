@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # gsc-cannibalization-finder
 
@@ -22,6 +22,8 @@ Roda offline na sua máquina, e nenhum dado é enviado para servidor nenhum.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -194,6 +196,24 @@ as páginas de serviço e as páginas de região disputem a mesma consulta:
 cada página tem o próprio termo-alvo, e a sobreposição é conferida nos
 dados do Search Console. Aqui ela está generalizada para uso público, sem
 regras específicas de um site.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é Google Search Console?](https://lucasferrazseo.com/glossario/google-search-console/) (verbete do glossário da Lucas Ferraz SEO): o que o painel gratuito do Google mostra (buscas, cliques, indexação) e como verificar o site e ler cada relatório.
+- [Posição média do Search Console x posição vista](https://lucasferraz.com/blog/posicao-media-do-search-console/) (artigo no lucasferraz.com): por que a posição média do Search Console difere da posição vista no Google: a mistura de consultas da página.
+- [O que é palavra-chave?](https://lucasferrazseo.com/glossario/palavra-chave/) (verbete do glossário da Lucas Ferraz SEO): o que é palavra-chave, os tipos e como escolher a de cada página do site.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI que compara o top 10 de duas ou mais buscas para dizer se uma página atende todas.
+- [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type): CLI que propõe o tipo de página dominante no top 10 de uma busca.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Crawler educado de links internos: páginas órfãs, profundidade, âncoras genéricas, nofollow e redirecionamentos.
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
 
 ## Como contribuir
 
