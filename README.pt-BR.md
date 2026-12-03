@@ -14,8 +14,28 @@ Roda offline na sua máquina, e nenhum dado é enviado para servidor nenhum.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que encontra canibalização no Google Search Console |
+| Para quem é | Profissionais de SEO e donos de site que analisam dados do Google Search Console |
+| Problema que resolve | Duas ou mais URLs do mesmo site podem dividir as impressões de uma consulta, e a exportação padrão do Search Console não mostra isso |
+| O que verifica | Consultas com 2+ URLs, divisão de impressões e cliques, posição média por URL, nível de severidade, pares de URLs que dividem consultas, exclusão de marca |
+| Entrada | Exportação CSV do Search Console com consulta e página juntas (API, Looker Studio ou exportação em massa para o BigQuery) |
+| Saída | Relatório no terminal, CSV, JSON, código de saída 1 com --strict quando há consulta de severidade alta |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Offline na sua máquina, nenhum dado enviado a servidor |
+| Idioma do relatório | Português do Brasil |
+| Superfícies relacionadas | Google Search Console, Looker Studio, BigQuery |
+| Limitações | Não lê as páginas, então não sabe dizer se duas URLs respondem à mesma intenção |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

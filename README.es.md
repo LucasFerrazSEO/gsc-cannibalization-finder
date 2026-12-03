@@ -17,8 +17,28 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 
 La herramienta imprime el informe en portugués de Brasil.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que encuentra canibalización en Google Search Console |
+| Para quién es | Profesionales de SEO y propietarios de sitios que analizan datos de Google Search Console |
+| Problema que resuelve | Dos o más URL del mismo sitio pueden dividir las impresiones de una consulta, y la exportación estándar de Search Console no lo muestra |
+| Qué verifica | Consultas con 2+ URL, reparto de impresiones y clics, posición media por URL, nivel de gravedad, pares de URL que comparten consultas, exclusión de marca |
+| Entrada | Exportación CSV de Search Console con consulta y página juntas (API, Looker Studio o exportación masiva a BigQuery) |
+| Salida | Informe en la terminal, CSV, JSON, código de salida 1 con --strict cuando hay una consulta de gravedad alta |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Sin conexión en tu equipo, sin enviar datos a ningún servidor |
+| Idioma del informe | Portugués de Brasil |
+| Superficies relacionadas | Google Search Console, Looker Studio, BigQuery |
+| Limitaciones | No lee las páginas, así que no puede saber si dos URL responden a la misma intención |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

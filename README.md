@@ -16,8 +16,28 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 
 The tool prints its report in Brazilian Portuguese.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line Google Search Console cannibalization finder |
+| Who it is for | SEO professionals and site owners who analyze Google Search Console data |
+| Problem it solves | Two or more URLs of the same site can split impressions for one query, and the default Search Console export does not show it |
+| What it checks | Queries with 2+ URLs, impression and click split, average position per URL, severity label, URL pairs that share queries, brand exclusion |
+| Input | Search Console CSV export with query and page together (API, Looker Studio or BigQuery bulk export) |
+| Output | Terminal report, CSV, JSON, exit code 1 with --strict when there is a high-severity query |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Offline on your machine, no data sent to any server |
+| Report language | Brazilian Portuguese |
+| Related surfaces | Google Search Console, Looker Studio, BigQuery |
+| Limitations | It does not read the pages, so it cannot tell whether two URLs answer the same intent |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
