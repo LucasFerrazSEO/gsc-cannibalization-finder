@@ -12,6 +12,8 @@ divided, the average position of each URL and a severity label, and it
 also ranks the pairs of pages that share the most queries. It runs offline
 on your machine, and no data is sent to any server.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese.
 
 ## Contents

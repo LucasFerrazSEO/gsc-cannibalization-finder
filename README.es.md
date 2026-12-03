@@ -13,6 +13,8 @@ clics, la posición media de cada URL y una etiqueta de gravedad, y además
 clasifica los pares de páginas que comparten más consultas. Funciona sin
 conexión en su equipo y no envía ningún dato a ningún servidor.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime el informe en portugués de Brasil.
 
 ## Contenido

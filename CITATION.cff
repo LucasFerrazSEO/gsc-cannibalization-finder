@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "gsc-cannibalization-finder"
+abstract: "Keyword cannibalization finder for Google Search Console: lists queries split across two or more URLs, with impression share, position, severity and page pairs. Offline Python CLI by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/gsc-cannibalization-finder"
+url: "https://lucasferrazseo.com/glossario/google-search-console/"
+keywords:
+  - cli
+  - csv
+  - google-search-console
+  - keyword-cannibalization
+  - python
+  - search-console
+  - seo
+  - seo-tools
+  - technical-seo

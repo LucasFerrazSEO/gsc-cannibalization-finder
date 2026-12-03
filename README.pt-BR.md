@@ -12,6 +12,8 @@ impressões e cliques se dividem, a posição média de cada URL e uma
 severidade, e ainda ordena os pares de páginas que mais dividem consultas.
 Roda offline na sua máquina, e nenhum dado é enviado para servidor nenhum.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)
